@@ -62,27 +62,27 @@
   name: name,
   subtitles: (
     link("mailto:lucas.phi@pm.me")[lucas.phi\@pm.me],
-    "Curitiba, Brazil",
+    "Tokyo, Japan",
     link("https://www.linkedin.com/in/lucasphi/")[LinkedIn],
     link("https://github.com/Caslus")[Github],
   )
 )
 
 = Summary
-*Software Engineer* experienced in leading development teams and optimizing high-availability financial systems processing millions of USD daily. Proficient in *Java, Spring, Go, React, and TypeScript*; multilingual with fluency in English and native Portuguese, alongside intermediate Spanish and basic Japanese skills.
+*Software Engineer* in Tokyo (student visa, eligible for work visa sponsorship) with experience coordinating engineering teams, building *AI agent tooling (MCP)*, and scaling high-availability financial systems processing *\$5.0M USD/day*. Skilled in *Java, Spring, Go, TypeScript, React*, and *AWS*; fluent in English and native in Portuguese, with intermediate Spanish and basic Japanese (studying full-time toward JLPT N2).
 
 = Experience
 #exp(
   title: "Software Engineer",
   subtitle: "Bradesco Seguros",
   location: "Curitiba, Brazil",
-  period: "Jan 2025 - Present",
+  period: "Jan 2025 - Sep 2026",
 )[
   #list(
     [Resolved *77%* of production errors in a customer-facing application by leveraging *Dynatrace* to isolate and fix a systemic asset-handling bottleneck within web portlets.],
     [Cut backend endpoint response times by *90%* by refactoring core *Java Spring* method implementations, simplifying *Oracle SQL* database logic, and eliminating redundant external REST API calls.],
-    [Led 6 analysts through production incidents and code debt cleanup, utilizing *Grafana* and log analysis to resolve high-frequency bugs for a *\$5.0M USD/day* reimbursement platform.],
-    [Automated repetitive internal workflows by developing dedicated application endpoints and *Bash* scripts triggered by *Linux* cron jobs, eliminating manual operational overhead.]
+    [Led 6 developers through production incidents and technical debt cleanup, utilizing *Grafana* and log analysis to resolve high-frequency bugs for a *\$5.0M USD/day* reimbursement platform.],
+    [Built 8 internal-tooling, application-agnostic, self-configuring *Model Context Protocol (MCP)* servers with *Node.js* and *Python* for AI-driven incident diagnosis across *ServiceNow, Jenkins, SVN*, and *Dynatrace*, organically adopted across 4 departments (operations, development, architecture, infrastructure) and cutting diagnosis time by *60%*.]
   )
 ]
 
@@ -94,8 +94,8 @@
 )[
   #list(
     [Designed, implemented and maintained a *React Native* mobile app with *200,000+* monthly active users, collaborating across teams to ensure a seamless user experience.],
-    [Partnered with product teams to translate strategic goals into key features for a web application built with *React* and *TypeScript*.],
-    [Unified customer-facing applications with 3 distinct vendor billing platforms, simplifying the user journey.]
+    [Partnered with product and backend teams to ship core self-service features for a *React* and *TypeScript* web portal serving *340,000+* telecom subscribers across Paraná.],
+    [Consolidated customer-facing workflows across 3 distinct vendor billing systems, streamlining payment operations and reducing user friction.]
   )
 ]
 
@@ -107,7 +107,7 @@
 )[
   #list(
     [Migrated legacy *Oracle SQL* procedures to *PostgreSQL*, significantly reducing annual licensing costs while improving database performance.],
-    [Worked closely with customers to build *10+* scalable and fault-tolerant reporting routes using *Java Spring*.],
+    [Collaborated with municipal stakeholders to architect and deliver *10+* fault-tolerant reporting APIs in *Java Spring*.],
     [Coded responsive, interactive web interfaces for *150+* public schools using *Angular*, *RxJS*, and *TypeScript*.]
   )
 ]
@@ -127,11 +127,12 @@
 
 = Technical Skills
 #list(
-  [*Software Engineering*: Java, Spring, Go, TypeScript, JavaScript, Node.js, REST APIs, OOP, RxJS],
+  [*Languages & Backend*: Java, Spring, Go, TypeScript, JavaScript, Node.js, Python, REST APIs, OOP, RxJS],
+  [*AI & Developer Tooling*: Model Context Protocol (MCP), AI Agent Workflows, AWS Kiro, ServiceNow, Jenkins],
   [*Frontend & Mobile*: React, React Native, Angular, HTML, CSS],
   [*Data Architecture*: OracleSQL, PostgreSQL, MySQL, MongoDB, Database Migration, Query Optimization],
   [*Infrastructure & Cloud*: AWS, Docker, Git, GitHub Actions, Linux, Bash Scripting, NGINX, Cron Jobs],
-  [*Observability & SRE*: Dynatrace, Grafana, Log Analysis, Incident Management]
+  [*Observability & SRE*: Dynatrace, Grafana, Log Analysis, Incident Management, Root Cause Analysis]
 )
 
 = Certifications
@@ -141,15 +142,4 @@
 )
 
 = Languages
-#list(
-  [*Portuguese*: Native],
-  [*English*: Fluent],
-  [*Spanish*: Intermediate],
-  [*Japanese*: Basic]
-)
-
-= Achievements and Activities
-#list(
-  [*Challenge Based Learning Hackathon* · Apple Developer Academy (Oct 2022)],
-  [*XIX Brazilian Computing Olympiad (OBI 2017)* · University of Campinas (UNICAMP) (2017)],
-)
+*Portuguese*: Native · *English*: Fluent · *Spanish*: Intermediate · *Japanese*: Basic (Targeting JLPT N2)
